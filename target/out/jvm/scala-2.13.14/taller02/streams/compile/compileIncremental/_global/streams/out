@@ -1,0 +1,33 @@
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [zinc] IncrementalCompile -----------[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] IncrementalCompile.incrementalCompile[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [inv] Initial changes[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   full compilation[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [inv] Initial invalidation outcome[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Ast.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/ExprParser.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Main.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/SintaxisDSL.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [inv] Recompiling all sources: number of invalidated sources > 50.0 percent of all sources[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [inv] Cycle 1[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   initially changed sources:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Ast.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/ExprParser.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Main.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/SintaxisDSL.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   sources selected for recompilation:[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Ast.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/ExprParser.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/Main.scala[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]     ${BASE}/src/main/scala/SintaxisDSL.scala[0m
+[0m[[0m[0minfo[0m] [0m[0m[taller02] compiling 4 Scala sources to C:\Users\David\Desktop\Taller02\target\out\jvm\scala-2.13.14\taller02\classes ...[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] Returning already retrieved and compiled bridge: C:\Users\David\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala2-sbt-bridge\2.13.14\scala2-sbt-bridge-2.13.14.jar.[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [zinc] Running cached compiler 377c6f31 for Scala compiler version 2.13.14[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [zinc] The Scala compiler is invoked with:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
+[0m[[0m[0mdebug[0m] [0m[0m	C:\Users\David\Desktop\Taller02\target\out\jvm\scala-2.13.14\taller02\classes;C:\Users\David\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.13.14\scala-library-2.13.14.jar;C:\Users\David\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\modules\scala-parser-combinators_2.13\2.4.0\scala-parser-combinators_2.13-2.4.0.jar[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] Scala compilation took 18.8612821 s[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] done compiling[0m
+[0m[[0m[0mdebug[0m] [0m[0m[taller02] [inv] Cycle 1 outcome[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   full compilation complete[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-2.13.14/taller02/classes[0m

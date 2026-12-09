@@ -1,0 +1,15 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(CalcDSLTest, org.scalatest.tools.Framework$$anon$1@67788997, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mCalcDSLTest:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 1. Operaciones básicas: suma, resta y multiplicación[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 2. Precedencia de operadores y paréntesis[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 3. Azúcar sintáctico ++ se resuelve en el parser como Suma(e, Num(1))[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 4. Expresión combinada con azúcar sintáctico y precedencia[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 5. Formateo seguro mediante Type Class Mostrable[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- 6. Casos límite y errores de sintaxis[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 1 second, 813 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 6[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 6, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mpassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m        CalcDSLTest[0m
